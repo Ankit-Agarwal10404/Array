@@ -29,7 +29,7 @@ class Q39{
 				return false;
 		}
 		return true;
-	}
+	}	
 
 	public static void display(int[] arr) {
 		for (int x : arr) {

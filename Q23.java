@@ -3,7 +3,7 @@
 // position to its right.
 // array[] = {1,2,3,4,5,6,7} , 
 // k=2 
-// Output: {6, 7, 1, 2, 3, 4, 5
+// Output: {6, 7, 1, 2, 3, 4, 5}
 
 
 class Q23{
